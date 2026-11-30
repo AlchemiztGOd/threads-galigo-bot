@@ -1,6 +1,6 @@
 {
-  "current_episode_id": 186,
-  "last_posted_at": "2026-11-29T13:01:51.256587+00:00",
+  "current_episode_id": 187,
+  "last_posted_at": "2026-11-30T04:00:35.651054+00:00",
   "history": [
     {
       "episode_id": 1,
@@ -3136,6 +3136,23 @@
       ],
       "parts_count": 4,
       "posted_at": "2026-11-29T13:01:51.256587+00:00",
+      "image_url": null,
+      "mode": "live"
+    },
+    {
+      "episode_id": 186,
+      "title": "Falsafah Luhur Siriq na Pesse",
+      "arc": "Jilid 8: Pendaratan di Tana Kelling dan Perang Penaklukan",
+      "slot": "Hari 62 - Malam (20:05 WITA)",
+      "post_id": "18112987112620887",
+      "thread_ids": [
+        "18112987112620887",
+        "17931327276439008",
+        "18132784333650606",
+        "17929773780435359"
+      ],
+      "parts_count": 4,
+      "posted_at": "2026-11-30T04:00:35.651054+00:00",
       "image_url": null,
       "mode": "live"
     }
