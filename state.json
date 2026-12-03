@@ -1,6 +1,6 @@
 {
-  "current_episode_id": 190,
-  "last_posted_at": "2026-12-02T10:21:36.295760+00:00",
+  "current_episode_id": 191,
+  "last_posted_at": "2026-12-03T14:42:25.839787+00:00",
   "history": [
     {
       "episode_id": 1,
@@ -3204,6 +3204,23 @@
       ],
       "parts_count": 4,
       "posted_at": "2026-12-02T10:21:36.295760+00:00",
+      "image_url": null,
+      "mode": "live"
+    },
+    {
+      "episode_id": 190,
+      "title": "Sumpah Layar Terkembang Ksatria Samudra",
+      "arc": "Jilid 8: Pendaratan di Tana Kelling dan Perang Penaklukan",
+      "slot": "Hari 64 - Pagi (07:05 WITA)",
+      "post_id": "18134265250840159",
+      "thread_ids": [
+        "18134265250840159",
+        "17878379355650090",
+        "18213483052366938",
+        "18345790678257959"
+      ],
+      "parts_count": 4,
+      "posted_at": "2026-12-03T14:42:25.839787+00:00",
       "image_url": null,
       "mode": "live"
     }
