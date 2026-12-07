@@ -1,6 +1,6 @@
 {
-  "current_episode_id": 197,
-  "last_posted_at": "2026-12-06T12:58:55.782838+00:00",
+  "current_episode_id": 198,
+  "last_posted_at": "2026-12-07T04:05:20.372602+00:00",
   "history": [
     {
       "episode_id": 1,
@@ -3323,6 +3323,23 @@
       ],
       "parts_count": 4,
       "posted_at": "2026-12-06T12:58:55.782838+00:00",
+      "image_url": null,
+      "mode": "live"
+    },
+    {
+      "episode_id": 197,
+      "title": "Kearifan Hukum Laut Amanna Gappa",
+      "arc": "Jilid 8: Pendaratan di Tana Kelling dan Perang Penaklukan",
+      "slot": "Hari 66 - Siang (12:05 WITA)",
+      "post_id": "18422798464080056",
+      "thread_ids": [
+        "18422798464080056",
+        "18136281304818238",
+        "18123693265945906",
+        "18441495520182344"
+      ],
+      "parts_count": 4,
+      "posted_at": "2026-12-07T04:05:20.372602+00:00",
       "image_url": null,
       "mode": "live"
     }
