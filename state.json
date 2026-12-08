@@ -1,6 +1,6 @@
 {
-  "current_episode_id": 200,
-  "last_posted_at": "2026-12-08T08:03:09.379728+00:00",
+  "current_episode_id": 201,
+  "last_posted_at": "2026-12-08T23:16:08.892225+00:00",
   "history": [
     {
       "episode_id": 1,
@@ -3376,8 +3376,25 @@
       "posted_at": "2026-12-08T08:03:09.379728+00:00",
       "image_url": null,
       "mode": "live"
+    },
+    {
+      "episode_id": 200,
+      "title": "Sumpah Layar Terkembang Ksatria Samudra",
+      "arc": "Jilid 8: Pendaratan di Tana Kelling dan Perang Penaklukan",
+      "slot": "Hari 67 - Siang (12:05 WITA)",
+      "post_id": "17922933009545067",
+      "thread_ids": [
+        "17922933009545067",
+        "18122427637992079",
+        "18133712191863594",
+        "18132057487860594"
+      ],
+      "parts_count": 4,
+      "posted_at": "2026-12-08T23:16:08.892225+00:00",
+      "image_url": null,
+      "mode": "live"
     }
   ],
-  "threads_access_token": "THAAZCZBL8nQUDdBYmJxLUViVENjSFhRN1FXSlJXMDJ3WFNxTXdEZAl92MFNheWlIV0xlQTdiSG9jZA2RGMGtZAdnh0ZAU5ldWxGamFmLXpzLWNXXzJ5bFVPR3FVTERlTzY3ajl2YkRFN1BUOXpTa1IwRGdvVlgtM0tyZAFF6RW0xWHl4UUtndwZDZD",
-  "token_last_refreshed_at": "2026-12-01T11:33:15.261462+00:00"
+  "threads_access_token": "THAAZCZBL8nQUDdBYllaRXpVbFVPR0FMOXBCbEFPTXNlejVOd3o1ZAUF3LXlrejd4MFZAnR0xyQ1BVZAHRGZAVJ5c3kwekRWVVJHQkpYTjFFRUxGRU9PZAWJmM3MtSFV2NjRjTWdxS3c5YW5fenBnc3k5akgxalZABZAVFDTDNJVi14U3hXdkpDZAwZDZD",
+  "token_last_refreshed_at": "2026-12-08T23:14:37.563568+00:00"
 }
