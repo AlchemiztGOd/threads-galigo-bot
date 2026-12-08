@@ -1,6 +1,6 @@
 {
-  "current_episode_id": 199,
-  "last_posted_at": "2026-12-07T15:02:34.377983+00:00",
+  "current_episode_id": 200,
+  "last_posted_at": "2026-12-08T08:03:09.379728+00:00",
   "history": [
     {
       "episode_id": 1,
@@ -3357,6 +3357,23 @@
       ],
       "parts_count": 4,
       "posted_at": "2026-12-07T15:02:34.377983+00:00",
+      "image_url": null,
+      "mode": "live"
+    },
+    {
+      "episode_id": 199,
+      "title": "Mitos Bahtera Pasompe dan Pesan Ekologis",
+      "arc": "Jilid 8: Pendaratan di Tana Kelling dan Perang Penaklukan",
+      "slot": "Hari 67 - Pagi (07:05 WITA)",
+      "post_id": "18600511852068846",
+      "thread_ids": [
+        "18600511852068846",
+        "18663788056011309",
+        "18290562265288129",
+        "17913631341571457"
+      ],
+      "parts_count": 4,
+      "posted_at": "2026-12-08T08:03:09.379728+00:00",
       "image_url": null,
       "mode": "live"
     }
