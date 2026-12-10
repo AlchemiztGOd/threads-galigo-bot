@@ -1,6 +1,6 @@
 {
-  "current_episode_id": 202,
-  "last_posted_at": "2026-12-09T17:43:35.432694+00:00",
+  "current_episode_id": 203,
+  "last_posted_at": "2026-12-10T11:09:55.395559+00:00",
   "history": [
     {
       "episode_id": 1,
@@ -3408,6 +3408,23 @@
       ],
       "parts_count": 4,
       "posted_at": "2026-12-09T17:43:35.432694+00:00",
+      "image_url": null,
+      "mode": "live"
+    },
+    {
+      "episode_id": 202,
+      "title": "Kearifan Hukum Laut Amanna Gappa",
+      "arc": "Jilid 9: Meluluhkan Hati Putri We Cudai dan Pernikahan Akbar",
+      "slot": "Hari 68 - Pagi (07:05 WITA)",
+      "post_id": "17922617889538292",
+      "thread_ids": [
+        "17922617889538292",
+        "17961783321278330",
+        "17920818087509806",
+        "17903295753615174"
+      ],
+      "parts_count": 4,
+      "posted_at": "2026-12-10T11:09:55.395559+00:00",
       "image_url": null,
       "mode": "live"
     }
