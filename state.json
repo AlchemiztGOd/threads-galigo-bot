@@ -1,6 +1,6 @@
 {
-  "current_episode_id": 205,
-  "last_posted_at": "2026-12-12T05:23:44.553943+00:00",
+  "current_episode_id": 206,
+  "last_posted_at": "2026-12-13T04:01:26.877396+00:00",
   "history": [
     {
       "episode_id": 1,
@@ -3459,6 +3459,23 @@
       ],
       "parts_count": 4,
       "posted_at": "2026-12-12T05:23:44.553943+00:00",
+      "image_url": null,
+      "mode": "live"
+    },
+    {
+      "episode_id": 205,
+      "title": "Sumpah Layar Terkembang Ksatria Samudra",
+      "arc": "Jilid 9: Meluluhkan Hati Putri We Cudai dan Pernikahan Akbar",
+      "slot": "Hari 69 - Pagi (07:05 WITA)",
+      "post_id": "18115317257630279",
+      "thread_ids": [
+        "18115317257630279",
+        "18119703599151931",
+        "18121958693600900",
+        "18148024357613228"
+      ],
+      "parts_count": 4,
+      "posted_at": "2026-12-13T04:01:26.877396+00:00",
       "image_url": null,
       "mode": "live"
     }
