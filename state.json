@@ -1,6 +1,6 @@
 {
-  "current_episode_id": 209,
-  "last_posted_at": "2026-12-15T09:41:18.738686+00:00",
+  "current_episode_id": 210,
+  "last_posted_at": "2026-12-16T05:41:37.778448+00:00",
   "history": [
     {
       "episode_id": 1,
@@ -3529,8 +3529,25 @@
       "posted_at": "2026-12-15T09:41:18.738686+00:00",
       "image_url": null,
       "mode": "live"
+    },
+    {
+      "episode_id": 209,
+      "title": "Mitos Bahtera Pasompe dan Pesan Ekologis",
+      "arc": "Jilid 9: Meluluhkan Hati Putri We Cudai dan Pernikahan Akbar",
+      "slot": "Hari 70 - Siang (12:05 WITA)",
+      "post_id": "18135065887761881",
+      "thread_ids": [
+        "18135065887761881",
+        "18084294707738056",
+        "17963454315267461",
+        "18039749744887281"
+      ],
+      "parts_count": 4,
+      "posted_at": "2026-12-16T05:41:37.778448+00:00",
+      "image_url": null,
+      "mode": "live"
     }
   ],
-  "threads_access_token": "THAAZCZBL8nQUDdBYllaRXpVbFVPR0FMOXBCbEFPTXNlejVOd3o1ZAUF3LXlrejd4MFZAnR0xyQ1BVZAHRGZAVJ5c3kwekRWVVJHQkpYTjFFRUxGRU9PZAWJmM3MtSFV2NjRjTWdxS3c5YW5fenBnc3k5akgxalZABZAVFDTDNJVi14U3hXdkpDZAwZDZD",
-  "token_last_refreshed_at": "2026-12-08T23:14:37.563568+00:00"
+  "threads_access_token": "THAAZCZBL8nQUDdBYlpWQzdxTE0tMGtaY3l6cW9aSXNwcnFjNlNqOE9HTUNXVE1qV3k5V3N1dE12djFQVEgyc2xvaDdmTjV0ZATg4UktwYlBsVmR4MnU1VHItWnVRTS1sNEc4NGgyVDBrTVlqT0FLOVk3T0tSQkVlVWdGM2t2a0l4Qi0wZAwZDZD",
+  "token_last_refreshed_at": "2026-12-16T05:39:56.876388+00:00"
 }
