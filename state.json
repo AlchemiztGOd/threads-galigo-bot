@@ -1,6 +1,6 @@
 {
-  "current_episode_id": 211,
-  "last_posted_at": "2026-12-16T20:53:26.533108+00:00",
+  "current_episode_id": 212,
+  "last_posted_at": "2026-12-17T03:06:15.017102+00:00",
   "history": [
     {
       "episode_id": 1,
@@ -3561,6 +3561,23 @@
       ],
       "parts_count": 4,
       "posted_at": "2026-12-16T20:53:26.533108+00:00",
+      "image_url": null,
+      "mode": "live"
+    },
+    {
+      "episode_id": 211,
+      "title": "Falsafah Luhur Siriq na Pesse",
+      "arc": "Jilid 9: Meluluhkan Hati Putri We Cudai dan Pernikahan Akbar",
+      "slot": "Hari 71 - Pagi (07:05 WITA)",
+      "post_id": "17995098687083410",
+      "thread_ids": [
+        "17995098687083410",
+        "18161304613520734",
+        "17903391156398840",
+        "18030327872959615"
+      ],
+      "parts_count": 4,
+      "posted_at": "2026-12-17T03:06:15.017102+00:00",
       "image_url": null,
       "mode": "live"
     }
