@@ -1,6 +1,6 @@
 {
-  "current_episode_id": 224,
-  "last_posted_at": "2026-12-21T01:54:41.548654+00:00",
+  "current_episode_id": 225,
+  "last_posted_at": "2026-12-21T11:36:36.758328+00:00",
   "history": [
     {
       "episode_id": 1,
@@ -3782,6 +3782,23 @@
       ],
       "parts_count": 4,
       "posted_at": "2026-12-21T01:54:41.548654+00:00",
+      "image_url": null,
+      "mode": "live"
+    },
+    {
+      "episode_id": 224,
+      "title": "Mitos Bahtera Pasompe dan Pesan Ekologis",
+      "arc": "Jilid 9: Meluluhkan Hati Putri We Cudai dan Pernikahan Akbar",
+      "slot": "Hari 75 - Siang (12:05 WITA)",
+      "post_id": "18052902056834171",
+      "thread_ids": [
+        "18052902056834171",
+        "18141018676860014",
+        "18107110706428282",
+        "18037059503860260"
+      ],
+      "parts_count": 4,
+      "posted_at": "2026-12-21T11:36:36.758328+00:00",
       "image_url": null,
       "mode": "live"
     }
