@@ -1,6 +1,6 @@
 {
-  "current_episode_id": 223,
-  "last_posted_at": "2026-12-20T16:59:50.883270+00:00",
+  "current_episode_id": 224,
+  "last_posted_at": "2026-12-21T01:54:41.548654+00:00",
   "history": [
     {
       "episode_id": 1,
@@ -3765,6 +3765,23 @@
       ],
       "parts_count": 4,
       "posted_at": "2026-12-20T16:59:50.883270+00:00",
+      "image_url": null,
+      "mode": "live"
+    },
+    {
+      "episode_id": 223,
+      "title": "Pappaseng: Empat Pilar Kejayaan Negeri",
+      "arc": "Jilid 9: Meluluhkan Hati Putri We Cudai dan Pernikahan Akbar",
+      "slot": "Hari 75 - Pagi (07:05 WITA)",
+      "post_id": "17916371151396444",
+      "thread_ids": [
+        "17916371151396444",
+        "18159487333536038",
+        "18000855498120294",
+        "17921847537509786"
+      ],
+      "parts_count": 4,
+      "posted_at": "2026-12-21T01:54:41.548654+00:00",
       "image_url": null,
       "mode": "live"
     }
