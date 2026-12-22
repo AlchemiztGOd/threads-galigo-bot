@@ -1,6 +1,6 @@
 {
-  "current_episode_id": 226,
-  "last_posted_at": "2026-12-21T20:55:27.866032+00:00",
+  "current_episode_id": 227,
+  "last_posted_at": "2026-12-22T03:44:32.015683+00:00",
   "history": [
     {
       "episode_id": 1,
@@ -3816,6 +3816,23 @@
       ],
       "parts_count": 4,
       "posted_at": "2026-12-21T20:55:27.866032+00:00",
+      "image_url": null,
+      "mode": "live"
+    },
+    {
+      "episode_id": 226,
+      "title": "Falsafah Luhur Siriq na Pesse",
+      "arc": "Jilid 10: Lahirnya I La Galigo dan Petualangan Masa Mudanya",
+      "slot": "Hari 76 - Pagi (07:05 WITA)",
+      "post_id": "18119374967615145",
+      "thread_ids": [
+        "18119374967615145",
+        "17920821384557409",
+        "18036461726872258",
+        "18130897612916211"
+      ],
+      "parts_count": 4,
+      "posted_at": "2026-12-22T03:44:32.015683+00:00",
       "image_url": null,
       "mode": "live"
     }
