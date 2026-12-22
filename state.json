@@ -1,6 +1,6 @@
 {
-  "current_episode_id": 227,
-  "last_posted_at": "2026-12-22T03:44:32.015683+00:00",
+  "current_episode_id": 228,
+  "last_posted_at": "2026-12-22T11:06:44.268836+00:00",
   "history": [
     {
       "episode_id": 1,
@@ -3833,6 +3833,23 @@
       ],
       "parts_count": 4,
       "posted_at": "2026-12-22T03:44:32.015683+00:00",
+      "image_url": null,
+      "mode": "live"
+    },
+    {
+      "episode_id": 227,
+      "title": "Kearifan Hukum Laut Amanna Gappa",
+      "arc": "Jilid 10: Lahirnya I La Galigo dan Petualangan Masa Mudanya",
+      "slot": "Hari 76 - Siang (12:05 WITA)",
+      "post_id": "18120942116027005",
+      "thread_ids": [
+        "18120942116027005",
+        "18135214262478629",
+        "18055491278827985",
+        "17934132999432507"
+      ],
+      "parts_count": 4,
+      "posted_at": "2026-12-22T11:06:44.268836+00:00",
       "image_url": null,
       "mode": "live"
     }
